@@ -1,0 +1,1 @@
+"""Resume Tailor desktop application."""
